@@ -1,4 +1,4 @@
-a
+
 
 # PerformPredict
 PerformPredict is a machine learning-based web application designed to predict the academic performance of school and college students. It uses student-related information and trained machine learning models to generate predictions through a simple and user-friendly interface.
